@@ -9,7 +9,6 @@ message = "クライアント (%1$s/%2$s): %3$s"
 already_muted = "%s は既にミュートされています"
 permanently_muted = "%1$s はミュートされています。理由: %2$s"
 temporarily_muted = "ミュートされた %1$s %2$s。理由: %3$s"
-usage = "使い方: /vmute <player> [時間] [理由]"
 
 [server.pv.command.mute_list]
 empty = "プレイヤーがミュートされていません"
@@ -30,7 +29,6 @@ message = "設定をリロードしました"
 [server.pv.command.unmute]
 not_muted = "%s はミュートされていません"
 unmuted = "ミュート解除 %s"
-usage = "使い方: /vunmute <player>"
 
 [server.pv.error]
 mod_missing_kick_message = """

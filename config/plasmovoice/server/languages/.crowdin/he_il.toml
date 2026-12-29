@@ -9,7 +9,6 @@ message = "Clients (%1$s/%2$s): %3$s"
 already_muted = "%s כבר מושתק"
 permanently_muted = "%1$s מושתק לצמיתות. סיבה: %2$s"
 temporarily_muted = "מושתק %1$s %2$s. סיבה: %3$s"
-usage = "שימוש: vmute <player> [duration] [reason]/"
 
 [server.pv.command.mute_list]
 empty = "אין שחקנים מושתקים"
@@ -30,7 +29,6 @@ message = "קובץ config נטען בהצלחה"
 [server.pv.command.unmute]
 not_muted = "%s לא מושתק"
 unmuted = "הופסק השתקה של %s"
-usage = "שימוש: <vunmute <player/"
 
 [server.pv.error]
 mod_missing_kick_message = """

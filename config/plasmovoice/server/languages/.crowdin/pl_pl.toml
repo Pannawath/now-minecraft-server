@@ -9,7 +9,6 @@ message = "Klienci (%1$s/%2$s): %3$s"
 already_muted = "%s jest już wyciszony"
 permanently_muted = "%1$s jest permanentnie wyciszony. Powód: %2$s"
 temporarily_muted = "Wyciszono %1$s %2$s. Powód: %3$s"
-usage = "Użycie: /vmute <gracz> [długość] [powód]"
 
 [server.pv.command.mute_list]
 empty = "Żadni gracze nie są wyciszeni"
@@ -30,7 +29,6 @@ message = "Przeładowano konfigurację"
 [server.pv.command.unmute]
 not_muted = "%s nie jest wyciszony"
 unmuted = "Odciszono %s"
-usage = "Użycie: /vunmute <gracz>"
 
 [server.pv.error]
 mod_missing_kick_message = """

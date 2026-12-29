@@ -11,7 +11,6 @@ permanently_muted = "%1$s је заувек ућуткан. Разлог: %2$s"
 temporarily_muted = """
 
 %1$s је ућуткан %2$s. Разлог: %3$s"""
-usage = "Коришћење: /vmute <player> [трајање] [разлог]"
 
 [server.pv.command.mute_list]
 empty = "Ниједан играч није ућуткан"
@@ -30,7 +29,6 @@ message = "Конфигурација је поново учитана"
 [server.pv.command.unmute]
 not_muted = "%s Није ућуткан"
 unmuted = "%s Више није ућуткан"
-usage = "Коришћење: /vunmute <player>"
 
 [server.pv.error]
 mod_missing_kick_message = "Извините, али морате да инсталирате Plasmo Voice мод, да би играли на овом серверу. Скините овде: https://modrinth.com/plugin/plasmo-voice"

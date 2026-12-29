@@ -9,7 +9,6 @@ message = "Clients (%1$s/%2$s) : %3$s"
 already_muted = "%s est déjà muet"
 permanently_muted = "%1$s est rendu muet en permanence. Raison : %2$s"
 temporarily_muted = "%1$s rendu muet. Raison : %3$s"
-usage = "Utilisation: /vmute <joueur> [durée] [raison]"
 
 [server.pv.command.mute_list]
 empty = "Aucun joueur n'est muet"
@@ -30,7 +29,6 @@ message = "Configuration rechargée"
 [server.pv.command.unmute]
 not_muted = "%s n'est pas muet"
 unmuted = "%s n'est plus muet."
-usage = "Utilisation : /vunmute <joueur>"
 
 [server.pv.error]
 mod_missing_kick_message = """

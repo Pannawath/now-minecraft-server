@@ -9,7 +9,6 @@ message = "Клиенты (%1$s/%2$s): %3$s"
 already_muted = "%s уже замучен"
 permanently_muted = "%1$s замучен навсегда. Причина: %2$s"
 temporarily_muted = "%1$s замучен %2$s. Причина: %3$s"
-usage = "Использование: /vmute <игрок> [длительность] [причина]"
 
 [server.pv.command.mute_list]
 empty = "Нет игроков в муте"
@@ -30,7 +29,6 @@ message = "Конфиг перезагружен"
 [server.pv.command.unmute]
 not_muted = "%s не замучен"
 unmuted = "%s размучен"
-usage = "Использование: /vunmute <игрок>"
 
 [server.pv.error]
 mod_missing_kick_message = """

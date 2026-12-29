@@ -9,7 +9,6 @@ message = "Klienti (%1$s/%2$s): %3$s"
 already_muted = "%s je již ztlumený"
 permanently_muted = "%1$s je natrvalo ztlumen. Důvod: %2$s"
 temporarily_muted = "Ztlumen %1$s %2$s. Důvod: %3$s"
-usage = "Využití: /vmute <player> [trvání] [důvod]"
 
 [server.pv.command.mute_list]
 empty = "Žádní hráči nejsou ztlumeni"
@@ -30,7 +29,6 @@ message = "Konfigurace obnovena"
 [server.pv.command.unmute]
 not_muted = "%s není ztlumen"
 unmuted = "Zrušeno ztlumení %s"
-usage = "Využití: /vuntumlit <player>"
 
 [server.pv.error]
 mod_missing_kick_message = """
